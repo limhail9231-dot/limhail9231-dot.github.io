@@ -71,8 +71,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 </div>
 <style>
 #work{scroll-margin-top:56px}
-.tabs{position:sticky;top:56px;z-index:4;display:flex;gap:22px;overflow-x:auto;padding:0 var(--g);background:#fff;border-bottom:1px solid var(--line);scrollbar-width:none}
-.tabs button{flex:none;background:none;border:0;border-bottom:2px solid transparent;padding:12px 0;color:var(--mute)}
+.tabs{position:sticky;top:56px;z-index:4;display:flex;flex-wrap:wrap;column-gap:18px;padding:0 var(--g);background:#fff;border-bottom:1px solid var(--line)}
+.tabs button{flex:none;background:none;border:0;border-bottom:2px solid transparent;padding:9px 0;color:var(--mute)}
 .tabs button[aria-pressed=true]{border-bottom-color:var(--ink);color:var(--ink);font-weight:600}
 .grid{columns:2;column-gap:6px;padding:6px 6px 0}
 .grid .zoom{width:100%;margin-bottom:6px;break-inside:avoid}
@@ -82,38 +82,36 @@ button{font:inherit;color:inherit;cursor:pointer}
 @media (min-width:760px){.grid{columns:3;column-gap:12px;padding:12px var(--g) 0}.grid .zoom{margin-bottom:12px}}
 </style>
 <section id="work" aria-label="작업">
-<div class="tabs" role="group" aria-label="분야 고르기"><button type="button" data-c="top" aria-pressed="true">대표작</button><button type="button" data-c="edit" aria-pressed="false">화보</button><button type="button" data-c="people" aria-pressed="false">인물</button><button type="button" data-c="ad" aria-pressed="false">광고</button><button type="button" data-c="land" aria-pressed="false">풍경</button><button type="button" data-c="obj" aria-pressed="false">오브제</button></div>
+<div class="tabs" role="group" aria-label="분야 고르기"><button type="button" data-c="top" aria-pressed="true">대표작</button><button type="button" data-c="gem" aria-pressed="false">Plastic Gem</button><button type="button" data-c="chess" aria-pressed="false">체스</button><button type="button" data-c="face" aria-pressed="false">가면</button><button type="button" data-c="edit" aria-pressed="false">화보</button><button type="button" data-c="people" aria-pressed="false">인물</button><button type="button" data-c="ad" aria-pressed="false">광고</button><button type="button" data-c="land" aria-pressed="false">풍경</button><button type="button" data-c="obj" aria-pressed="false">오브제</button></div>
 <div class="grid">
+<button class="zoom" type="button" data-c="gem" hidden><img src="img/s/plasticgem1.jpg" data-full="img/plasticgem1.jpg" width="900" height="600" loading="lazy" alt="Plastic Gem, 청록에서 분홍으로 번지는 빛"></button>
+<button class="zoom" type="button" data-c="gem" hidden><img src="img/s/plasticgem2.jpg" data-full="img/plasticgem2.jpg" width="900" height="600" loading="lazy" alt="Plastic Gem, 자홍과 푸른 흰빛"></button>
+<button class="zoom" type="button" data-c="gem" hidden><img src="img/s/plasticgem3.jpg" data-full="img/plasticgem3.jpg" width="900" height="600" loading="lazy" alt="Plastic Gem, 초록과 붉은빛"></button>
+<button class="zoom" type="button" data-c="gem" hidden><img src="img/s/plasticgem4.jpg" data-full="img/plasticgem4.jpg" width="900" height="600" loading="lazy" alt="Plastic Gem, 보라와 초록빛"></button>
+<button class="zoom" type="button" data-c="gem" data-top><img src="img/s/plasticgem5.jpg" data-full="img/plasticgem5.jpg" width="900" height="600" loading="lazy" alt="Plastic Gem, 호박색과 파란빛"></button>
+<button class="zoom" type="button" data-c="gem" hidden><img src="img/s/plasticgem6.jpg" data-full="img/plasticgem6.jpg" width="900" height="600" loading="lazy" alt="Plastic Gem, 연두와 붉은빛"></button>
+<button class="zoom" type="button" data-c="gem" data-top><img src="img/s/plasticgem7.jpg" data-full="img/plasticgem7.jpg" width="900" height="600" loading="lazy" alt="Plastic Gem, 분홍과 노란빛"></button>
+<button class="zoom" type="button" data-c="gem" hidden><img src="img/s/plasticgem8.jpg" data-full="img/plasticgem8.jpg" width="900" height="600" loading="lazy" alt="Plastic Gem, 초록과 주황빛"></button>
+<button class="zoom" type="button" data-c="gem" hidden><img src="img/s/plasticgem9.jpg" data-full="img/plasticgem9.jpg" width="900" height="600" loading="lazy" alt="Plastic Gem, 파랑과 연두빛"></button>
+<button class="zoom" type="button" data-c="gem" hidden><img src="img/s/plasticgem10.jpg" data-full="img/plasticgem10.jpg" width="900" height="600" loading="lazy" alt="Plastic Gem, 진한 분홍빛"></button>
+<button class="zoom" type="button" data-c="chess" data-top><img src="img/s/chess9.jpg" data-full="img/chess9.jpg" width="900" height="600" loading="lazy" alt="체스판을 사이에 둔 두 모델"></button>
+<button class="zoom" type="button" data-c="chess" hidden><img src="img/s/chess7.jpg" data-full="img/chess7.jpg" width="900" height="600" loading="lazy" alt="서재에서 체스를 두는 두 모델"></button>
+<button class="zoom" type="button" data-c="chess" hidden><img src="img/s/chess13.jpg" data-full="img/chess13.jpg" width="600" height="900" loading="lazy" alt="책장에 손을 뻗은 여자와 정면을 보는 남자"></button>
+<button class="zoom" type="button" data-c="chess" data-top><img src="img/s/chess12.jpg" data-full="img/chess12.jpg" width="900" height="600" loading="lazy" alt="소파에 나란히 앉은 두 모델"></button>
+<button class="zoom" type="button" data-c="chess" hidden><img src="img/s/chess10.jpg" data-full="img/chess10.jpg" width="600" height="900" loading="lazy" alt="그림 앞에 앉은 남자와 뒤에 선 여자"></button>
+<button class="zoom" type="button" data-c="chess" hidden><img src="img/s/chess6.jpg" data-full="img/chess6.jpg" width="900" height="600" loading="lazy" alt="그림 옆에 나란히 선 두 모델"></button>
+<button class="zoom" type="button" data-c="chess" hidden><img src="img/s/chess11.jpg" data-full="img/chess11.jpg" width="900" height="600" loading="lazy" alt="가죽 의자에서 은잔을 든 남자"></button>
+<button class="zoom" type="button" data-c="chess" hidden><img src="img/s/chess14.jpg" data-full="img/chess14.jpg" width="600" height="900" loading="lazy" alt="책장 앞에 선 남자와 앉은 여자"></button>
+<button class="zoom" type="button" data-c="face" hidden><img src="img/s/face1.jpg" data-full="img/face1.jpg" width="900" height="600" loading="lazy" alt="담요 위에 놓인 눈 감은 얼굴 가면"></button>
+<button class="zoom" type="button" data-c="face" hidden><img src="img/s/face2.jpg" data-full="img/face2.jpg" width="900" height="600" loading="lazy" alt="알갱이 더미 위의 물방울 맺힌 얼굴 가면"></button>
+<button class="zoom" type="button" data-c="face" hidden><img src="img/s/face3.jpg" data-full="img/face3.jpg" width="900" height="600" loading="lazy" alt="배수구 옆의 물방울 맺힌 얼굴 가면"></button>
 <button class="zoom" type="button" data-c="edit" data-top><img src="img/s/tidal1.jpg" data-full="img/tidal1.jpg" width="675" height="900" loading="lazy" alt="해 질 녘 갯벌에서 엮은 의상을 입고 몸을 뒤로 젖힌 모델"></button>
-<button class="zoom" type="button" data-c="people" data-top><img src="img/s/sofa1.jpg" data-full="img/sofa1.jpg" width="900" height="600" loading="lazy" alt="빨간 소파에서 흰 꽃을 들고 돌아보는 여자"></button>
-<button class="zoom" type="button" data-c="people" data-top><img src="img/s/red8.jpg" data-full="img/red8.jpg" width="600" height="900" loading="lazy" alt="빨간 배경 앞 의자에 앉은 남자"></button>
-<button class="zoom" type="button" data-c="ad" data-top><img src="img/s/food1.jpg" data-full="img/food1.jpg" width="900" height="674" loading="lazy" alt="체스 무늬 도마 위의 위스키 병과 잔"></button>
-<button class="zoom" type="button" data-c="people" data-top><img src="img/s/night1.jpg" data-full="img/night1.jpg" width="600" height="900" loading="lazy" alt="밤 골목에서 플래시를 받은 분홍 머리 모델"></button>
-<button class="zoom" type="button" data-c="people" data-top><img src="img/s/street1.jpg" data-full="img/street1.jpg" width="600" height="900" loading="lazy" alt="콘크리트 구조물 앞에 선 긴 코트 차림의 남자"></button>
-<button class="zoom" type="button" data-c="people" data-top><img src="img/s/studio2.jpg" data-full="img/studio2.jpg" width="600" height="900" loading="lazy" alt="가죽 재킷을 입고 몸을 기울인 모델"></button>
-<button class="zoom" type="button" data-c="edit" data-top><img src="img/s/mask6.jpg" data-full="img/mask6.jpg" width="675" height="900" loading="lazy" alt="거울 아래 정면으로 선 흰 가면"></button>
-<button class="zoom" type="button" data-c="edit" data-top><img src="img/s/chess9.jpg" data-full="img/chess9.jpg" width="900" height="600" loading="lazy" alt="체스판을 사이에 둔 두 모델"></button>
-<button class="zoom" type="button" data-c="ad" data-top><img src="img/s/bar4.jpg" data-full="img/bar4.jpg" width="900" height="600" loading="lazy" alt="술병 선반 앞에 선 남자"></button>
-<button class="zoom" type="button" data-c="people" data-top><img src="img/s/sofa2.jpg" data-full="img/sofa2.jpg" width="600" height="900" loading="lazy" alt="시계 아래 소파에 기댄 여자"></button>
-<button class="zoom" type="button" data-c="people" data-top><img src="img/s/white2.jpg" data-full="img/white2.jpg" width="600" height="900" loading="lazy" alt="의자에 기댄 긴 머리 여자"></button>
-<button class="zoom wide" type="button" data-c="land" data-top><img src="img/s/air4.jpg" data-full="img/air4.jpg" width="900" height="382" loading="lazy" alt="해 질 녘 빛을 받은 채석장 항공사진"></button>
-<button class="zoom" type="button" data-c="people" data-top><img src="img/s/studio1.jpg" data-full="img/studio1.jpg" width="600" height="900" loading="lazy" alt="반지 낀 손을 펼친 선글라스 모델"></button>
-<button class="zoom" type="button" data-c="ad" data-top><img src="img/s/food2.jpg" data-full="img/food2.jpg" width="900" height="600" loading="lazy" alt="빨간 배경의 햄버거와 콜라"></button>
-<button class="zoom" type="button" data-c="people" data-top><img src="img/s/night3.jpg" data-full="img/night3.jpg" width="900" height="600" loading="lazy" alt="분홍 머리 모델이 골목 벽 앞에 앉은 사진"></button>
-<button class="zoom" type="button" data-c="ad" data-top><img src="img/s/product2.jpg" data-full="img/product2.jpg" width="900" height="600" loading="lazy" alt="조명 옆에 선 남자"></button>
 <button class="zoom" type="button" data-c="edit" data-top><img src="img/s/tidal2.jpg" data-full="img/tidal2.jpg" width="675" height="900" loading="lazy" alt="갯벌을 걸으며 뒤돌아보는 모델"></button>
 <button class="zoom" type="button" data-c="edit" hidden><img src="img/s/tidal3.jpg" data-full="img/tidal3.jpg" width="675" height="900" loading="lazy" alt="은색 후드를 쓰고 갯벌에 선 모델"></button>
 <button class="zoom" type="button" data-c="edit" hidden><img src="img/s/tidal4.jpg" data-full="img/tidal4.jpg" width="675" height="900" loading="lazy" alt="긴 꼬리 장식을 끌고 걷는 뒷모습"></button>
 <button class="zoom" type="button" data-c="edit" hidden><img src="img/s/tidal5.jpg" data-full="img/tidal5.jpg" width="600" height="900" loading="lazy" alt="은색 후드와 파란 방수포 장식의 뒷모습"></button>
 <button class="zoom" type="button" data-c="edit" hidden><img src="img/s/tidal6.jpg" data-full="img/tidal6.jpg" width="600" height="900" loading="lazy" alt="투명한 배낭 가까이"></button>
-<button class="zoom" type="button" data-c="edit" hidden><img src="img/s/chess7.jpg" data-full="img/chess7.jpg" width="900" height="600" loading="lazy" alt="서재에서 체스를 두는 두 모델"></button>
-<button class="zoom" type="button" data-c="edit" hidden><img src="img/s/chess6.jpg" data-full="img/chess6.jpg" width="900" height="600" loading="lazy" alt="그림 옆에 나란히 선 두 모델"></button>
-<button class="zoom" type="button" data-c="edit" hidden><img src="img/s/chess4.jpg" data-full="img/chess4.jpg" width="900" height="600" loading="lazy" alt="촛불 뒤의 남자"></button>
-<button class="zoom" type="button" data-c="edit" hidden><img src="img/s/chess5.jpg" data-full="img/chess5.jpg" width="900" height="600" loading="lazy" alt="촛불 사이에 엎드린 여자"></button>
-<button class="zoom" type="button" data-c="edit" hidden><img src="img/s/chess1.jpg" data-full="img/chess1.jpg" width="900" height="600" loading="lazy" alt="책상에 앉은 남자"></button>
-<button class="zoom" type="button" data-c="edit" hidden><img src="img/s/chess8.jpg" data-full="img/chess8.jpg" width="900" height="600" loading="lazy" alt="체스 말을 잡은 손"></button>
-<button class="zoom" type="button" data-c="edit" hidden><img src="img/s/chess3.jpg" data-full="img/chess3.jpg" width="900" height="600" loading="lazy" alt="깃펜을 쥔 손과 책"></button>
-<button class="zoom" type="button" data-c="edit" hidden><img src="img/s/chess2.jpg" data-full="img/chess2.jpg" width="900" height="600" loading="lazy" alt="돋보기를 들고 책을 보는 손"></button>
+<button class="zoom" type="button" data-c="edit" data-top><img src="img/s/mask6.jpg" data-full="img/mask6.jpg" width="675" height="900" loading="lazy" alt="거울 아래 정면으로 선 흰 가면"></button>
 <button class="zoom" type="button" data-c="edit" hidden><img src="img/s/mask5.jpg" data-full="img/mask5.jpg" width="675" height="900" loading="lazy" alt="뿔 달린 흰 가면 가까이"></button>
 <button class="zoom" type="button" data-c="edit" hidden><img src="img/s/mask8.jpg" data-full="img/mask8.jpg" width="675" height="900" loading="lazy" alt="둥근 거울 앞에 선 가면"></button>
 <button class="zoom" type="button" data-c="edit" hidden><img src="img/s/mask3.jpg" data-full="img/mask3.jpg" width="675" height="900" loading="lazy" alt="웅크려 앉은 가면"></button>
@@ -122,9 +120,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 <button class="zoom" type="button" data-c="edit" hidden><img src="img/s/mask4.jpg" data-full="img/mask4.jpg" width="675" height="900" loading="lazy" alt="수풀 앞에 선 가면"></button>
 <button class="zoom" type="button" data-c="edit" hidden><img src="img/s/mask7.jpg" data-full="img/mask7.jpg" width="600" height="900" loading="lazy" alt="거울 옆 가면의 옆모습"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/white1.jpg" data-full="img/white1.jpg" width="600" height="900" loading="lazy" alt="흰 배경의 단발머리 여자"></button>
+<button class="zoom" type="button" data-c="people" data-top><img src="img/s/white2.jpg" data-full="img/white2.jpg" width="600" height="900" loading="lazy" alt="의자에 기댄 긴 머리 여자"></button>
+<button class="zoom" type="button" data-c="people" data-top><img src="img/s/sofa1.jpg" data-full="img/sofa1.jpg" width="900" height="600" loading="lazy" alt="빨간 소파에서 흰 꽃을 들고 돌아보는 여자"></button>
+<button class="zoom" type="button" data-c="people" data-top><img src="img/s/sofa2.jpg" data-full="img/sofa2.jpg" width="600" height="900" loading="lazy" alt="시계 아래 소파에 기댄 여자"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/sofa3.jpg" data-full="img/sofa3.jpg" width="900" height="600" loading="lazy" alt="소파에 앉아 올려다보는 여자"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/sofa4.jpg" data-full="img/sofa4.jpg" width="900" height="600" loading="lazy" alt="흰 꽃을 들고 소파에 누운 여자"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/sofa5.jpg" data-full="img/sofa5.jpg" width="900" height="600" loading="lazy" alt="흰 꽃을 턱 가까이 든 여자"></button>
+<button class="zoom" type="button" data-c="people" data-top><img src="img/s/red8.jpg" data-full="img/red8.jpg" width="600" height="900" loading="lazy" alt="빨간 배경 앞 의자에 앉은 남자"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/red6.jpg" data-full="img/red6.jpg" width="600" height="900" loading="lazy" alt="재킷을 걸치고 앉아 찡그린 남자"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/red7.jpg" data-full="img/red7.jpg" width="600" height="900" loading="lazy" alt="넥타이를 잡고 위를 보는 남자"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/red4.jpg" data-full="img/red4.jpg" width="600" height="900" loading="lazy" alt="의자 위에 쪼그려 앉은 남자"></button>
@@ -132,14 +134,24 @@ button{font:inherit;color:inherit;cursor:pointer}
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/red1.jpg" data-full="img/red1.jpg" width="602" height="900" loading="lazy" alt="사탕을 문 남자 가까이"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/red2.jpg" data-full="img/red2.jpg" width="600" height="900" loading="lazy" alt="사탕을 들고 옆을 보는 남자"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/red3.jpg" data-full="img/red3.jpg" width="600" height="900" loading="lazy" alt="머리를 긁으며 찡그린 남자"></button>
+<button class="zoom" type="button" data-c="people" data-top><img src="img/s/studio2.jpg" data-full="img/studio2.jpg" width="600" height="900" loading="lazy" alt="가죽 재킷을 입고 몸을 기울인 모델"></button>
+<button class="zoom" type="button" data-c="people" data-top><img src="img/s/studio1.jpg" data-full="img/studio1.jpg" width="600" height="900" loading="lazy" alt="반지 낀 손을 펼친 선글라스 모델"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/studio3.jpg" data-full="img/studio3.jpg" width="600" height="900" loading="lazy" alt="검은 배경에 웅크려 앉은 모델"></button>
+<button class="zoom" type="button" data-c="people" data-top><img src="img/s/night1.jpg" data-full="img/night1.jpg" width="600" height="900" loading="lazy" alt="밤 골목에서 플래시를 받은 분홍 머리 모델"></button>
+<button class="zoom" type="button" data-c="people" data-top><img src="img/s/night3.jpg" data-full="img/night3.jpg" width="900" height="600" loading="lazy" alt="분홍 머리 모델이 골목 벽 앞에 앉은 사진"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/night2.jpg" data-full="img/night2.jpg" width="600" height="900" loading="lazy" alt="바닥을 짚고 앉은 분홍 머리 모델"></button>
+<button class="zoom" type="button" data-c="people" data-top><img src="img/s/street1.jpg" data-full="img/street1.jpg" width="600" height="900" loading="lazy" alt="콘크리트 구조물 앞에 선 긴 코트 차림의 남자"></button>
 <button class="zoom" type="button" data-c="people" hidden><img src="img/s/street2.jpg" data-full="img/street2.jpg" width="900" height="600" loading="lazy" alt="선글라스를 쓰고 웅크려 앉은 흑백의 여자"></button>
+<button class="zoom" type="button" data-c="ad" data-top><img src="img/s/food1.jpg" data-full="img/food1.jpg" width="900" height="674" loading="lazy" alt="체스 무늬 도마 위의 위스키 병과 잔"></button>
+<button class="zoom" type="button" data-c="ad" data-top><img src="img/s/food2.jpg" data-full="img/food2.jpg" width="900" height="600" loading="lazy" alt="빨간 배경의 햄버거와 콜라"></button>
 <button class="zoom" type="button" data-c="ad" hidden><img src="img/s/bar1.jpg" data-full="img/bar1.jpg" width="600" height="900" loading="lazy" alt="와인잔을 든 남자 가까이"></button>
+<button class="zoom" type="button" data-c="ad" data-top><img src="img/s/bar4.jpg" data-full="img/bar4.jpg" width="900" height="600" loading="lazy" alt="술병 선반 앞에 선 남자"></button>
 <button class="zoom" type="button" data-c="ad" hidden><img src="img/s/bar3.jpg" data-full="img/bar3.jpg" width="600" height="900" loading="lazy" alt="와인잔을 들고 앉은 남자"></button>
 <button class="zoom" type="button" data-c="ad" hidden><img src="img/s/bar2.jpg" data-full="img/bar2.jpg" width="900" height="600" loading="lazy" alt="잔과 병을 든 남자"></button>
+<button class="zoom" type="button" data-c="ad" data-top><img src="img/s/product2.jpg" data-full="img/product2.jpg" width="900" height="600" loading="lazy" alt="조명 옆에 선 남자"></button>
 <button class="zoom" type="button" data-c="ad" hidden><img src="img/s/product1.jpg" data-full="img/product1.jpg" width="900" height="600" loading="lazy" alt="흰 배경에서 작은 병을 든 남자"></button>
 <button class="zoom" type="button" data-c="ad" hidden><img src="img/s/product3.jpg" data-full="img/product3.jpg" width="900" height="600" loading="lazy" alt="책을 들고 앉은 남자"></button>
+<button class="zoom wide" type="button" data-c="land" data-top><img src="img/s/air4.jpg" data-full="img/air4.jpg" width="900" height="382" loading="lazy" alt="해 질 녘 빛을 받은 채석장 항공사진"></button>
 <button class="zoom wide" type="button" data-c="land" hidden><img src="img/s/air1.jpg" data-full="img/air1.jpg" width="900" height="382" loading="lazy" alt="눈 덮인 산에 둘러싸인 항구 도시 항공사진"></button>
 <button class="zoom wide" type="button" data-c="land" hidden><img src="img/s/air3.jpg" data-full="img/air3.jpg" width="900" height="382" loading="lazy" alt="구름 사이로 드러난 겨울 능선 항공사진"></button>
 <button class="zoom wide" type="button" data-c="land" hidden><img src="img/s/air2.jpg" data-full="img/air2.jpg" width="900" height="382" loading="lazy" alt="눈 내린 해안 마을과 산맥 항공사진"></button>
